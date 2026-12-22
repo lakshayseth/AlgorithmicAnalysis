@@ -22,7 +22,7 @@ jobs:
       - name: Install dependencies
         run: |
           pip install pandas numpy mplfinance
-          pip install --upgrade --no-cache-dir git+https://github.com/baselsm/tvdatafeed.git
+          pip install tradingview-datafeed==2.1.0
 
       - name: Run script
         run: |
