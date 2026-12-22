@@ -22,7 +22,7 @@ jobs:
       - name: Install dependencies
         run: |
           pip install pandas numpy mplfinance
-          pip install --upgrade --no-cache-dir git+https://github.com/rongardF/tvdatafeed.git
+          pip install --upgrade --no-cache-dir git+https://github.com/StreamAlpha/tvdatafeed.git
 
       - name: Run script
         run: |
